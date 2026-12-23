@@ -1,1 +1,1 @@
-# swag-labs-framework
+# Swag Labs - Selenium Test Automation Framework
