@@ -1,1 +1,1 @@
-# swag-labs-framework
+# Swag Labs - Automated Testing Framework
